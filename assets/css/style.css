@@ -1,0 +1,37 @@
+/* assets/css/style.css */
+:root{
+  --brand:#ff4d00;
+  --brand-dark:#8a0000;
+}
+.hero-bg{
+  background: radial-gradient(1200px 600px at -10% -10%, rgba(255,77,0,.3), transparent 60%), 
+              linear-gradient(135deg, var(--brand-dark), var(--brand));
+  position:absolute; inset:0; z-index:-1;
+}
+.hero-illustration{ max-height: 360px; }
+.product-card .card-img-top{ object-fit:cover; height:200px; }
+.btn-primary{ background: var(--brand); border-color: var(--brand); }
+.btn-primary:hover{ background: #ff590f; border-color:#ff590f; }
+.navbar .nav-link.active{ font-weight:700; }
+.rounded-4{ border-radius:1rem!important; }
+.bg-secondary-subtle{ background: #f3f4f6!important; }
+
+/*about section */
+ /* Custom cursor on hover */
+  .zoom-img {
+    transition: transform 0.3s ease;
+  }
+
+  .about-card:hover .zoom-img {
+    transform: scale(1.05);
+  }
+
+  /* Optional: smooth shadow and slight lift on hover */
+  .about-card {
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+  }
+
+  .about-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+  }
